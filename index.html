@@ -133,71 +133,6 @@
             </div>
           </div>
         </div>
-
-        <!-- 3D Helpdesk Workbench Viewport -->
-        <div class="workbench-frame" aria-label="Interactive 3D Helpdesk Workbench">
-          <div class="workbench-topbar">
-            <div class="workbench-title-wrap">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="3" width="20" height="14" rx="2" />
-                <line x1="8" y1="21" x2="16" y2="21" />
-                <line x1="12" y1="17" x2="12" y2="21" />
-              </svg>
-              <span class="workbench-title">Helpdesk workbench</span>
-            </div>
-            <div class="workbench-topbar-right">
-              <span class="workbench-tooltip" id="workbench-tooltip">Drag to orbit · Click component</span>
-              <span class="workbench-demo-tag">Interactive demo</span>
-            </div>
-          </div>
-
-          <div class="workbench-canvas-wrap" id="workbench-canvas-wrap">
-            <canvas id="helpdesk-canvas" aria-label="Interactive 3D IT Helpdesk workstation with monitor, 1U network switch, keyboard, and headset"></canvas>
-
-            <div class="workbench-live-status">
-              <div class="workbench-ticket-readout">
-                <span class="status-dot status-dot--warn" id="workbench-status-dot" aria-hidden="true"></span>
-                <span id="workbench-ticket-readout">
-                  <span class="mono-id">INC-4082</span> · <strong>VPN auth timeout on branch laptops</strong> · <span>In triage</span>
-                </span>
-              </div>
-              <span class="workbench-hint">Keys 1–4 · R reset</span>
-            </div>
-
-            <div class="workbench-fallback" id="workbench-fallback">
-              <p class="mono-id">WebGL preview unavailable on this device</p>
-              <p>The 3D helpdesk workstation requires WebGL support. All portfolio sections, triage workflow, and project gallery below remain fully available.</p>
-            </div>
-          </div>
-
-          <div class="workbench-controls">
-            <div class="preset-group" role="group" aria-label="Camera presets">
-              <button type="button" class="preset-btn is-active" data-preset="overview" aria-pressed="true">
-                <span class="keycap">1</span>
-                <span>Overview</span>
-              </button>
-              <button type="button" class="preset-btn" data-preset="console" aria-pressed="false">
-                <span class="keycap">2</span>
-                <span>Console</span>
-              </button>
-              <button type="button" class="preset-btn" data-preset="network" aria-pressed="false">
-                <span class="keycap">3</span>
-                <span>Network</span>
-              </button>
-              <button type="button" class="preset-btn" data-preset="hardware" aria-pressed="false">
-                <span class="keycap">4</span>
-                <span>Hardware</span>
-              </button>
-            </div>
-
-            <button type="button" class="diag-btn" id="diag-trigger-btn">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
-              </svg>
-              <span>Run diagnostic</span>
-            </button>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -230,8 +165,8 @@
               <div class="staff-photo-wrap">
                 <img
                   class="staff-photo"
-                  src="img/profilivan.jpg"
-                  alt="Portrait of Djihan Qfan Hirawan in a dark charcoal blazer"
+                  src="img/profil-about.webp"
+                  alt="Black and white studio portrait of Djihan Qfan Hirawan"
                   loading="lazy"
                 >
               </div>
@@ -1293,7 +1228,6 @@
     </div>
   </div>
 
-  <script type="module" src="js/helpdesk-3d.js"></script>
   <script defer src="js/portfolio.js"></script>
 </body>
 
