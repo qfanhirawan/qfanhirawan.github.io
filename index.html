@@ -2,610 +2,1203 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <title>Djihan Qfan Portfolio</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="Free HTML Templates" name="keywords">
-    <meta content="Free HTML Templates" name="description">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Djihan Qfan Hirawan — IT Helpdesk, UI/UX Designer &amp; .NET Developer</title>
+  <meta name="description" content="Portfolio of Djihan Qfan Hirawan — IT Helpdesk at Indomobil CSM Corporatama, UI/UX Designer, and .NET Web Developer based in Jakarta Barat.">
 
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0d14'/%3E%3Crect x='1' y='1' width='30' height='30' rx='5' fill='none' stroke='%232dd4bf' stroke-opacity='0.45' stroke-width='1.5'/%3E%3Cpath d='M10 11h12v10H10z' fill='none' stroke='%23eef0f5' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='22' cy='21' r='2.5' fill='%232dd4bf'/%3E%3C/svg%3E">
 
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet"> 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-
-    <!-- Libraries Stylesheet -->
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/portfolio.css">
 </head>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="51">
-    <!-- Navbar Start -->
-    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-lg-5">
-        <a href="index.html" class="navbar-brand ml-lg-3">
-            <h1 class="m-0 display-5"><span class="text-primary">Qfan</span>Portfolio</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Fixed Quiet Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Qfan Portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="12" rx="2" />
+            <path d="M8 20h8" />
+            <path d="M12 16v4" />
+            <path d="M7 9l2.5 2L7 13" />
+            <path d="M12 13h4" />
+          </svg>
+        </span>
+        <span>Qfan Hirawan</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#qualification" class="nav-link">Experience</a>
+        <a href="#service" class="nav-link">Skills</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn--primary btn--sm header-cta">Open inquiry</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
         </button>
-        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
-            <div class="navbar-nav m-auto py-0">
-                <a href="#home" class="nav-item nav-link active">Home</a>
-                <a href="#about" class="nav-item nav-link">About</a>
-                <a href="#qualification" class="nav-item nav-link">Quality</a>
-                <a href="#service" class="nav-item nav-link">Skill</a>
-                <a href="#portfolio" class="nav-item nav-link">Portfolio</a>
-                <!--<a href="#testimonial" class="nav-item nav-link">Review</a>
-                <a href="#blog" class="nav-item nav-link">Blog</a>-->
-                <a href="#contact" class="nav-item nav-link">Contact</a>
-            </div>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ivan.hirawan@gmail.com&su=Invitation&body=Halo,%0A%0AKami ingin mengundang Anda untuk bergabung dengan tim kami karena kami yakin bahwa bakat dan keterampilan Anda akan membantu kami mencapai tujuan perusahaan kami." class="btn btn-outline-primary d-none d-lg-block">Hire Me</a>
-        </div>
-    </nav>
-    <!-- Navbar End -->
-
-
-    <!-- Video Modal Start -->
-    <div class="modal fade" id="videoModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-body">
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>        
-                    <!-- 16:9 aspect ratio -->
-                    <div class="embed-responsive embed-responsive-16by9">
-                        <iframe class="embed-responsive-item" src="" id="video"  allowscriptaccess="always" allow="autoplay"></iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
+      </div>
     </div>
-    <!-- Video Modal End -->
+  </header>
 
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <ul class="mobile-drawer-list">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#qualification" class="nav-link">Experience</a></li>
+      <li><a href="#service" class="nav-link">Skills</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </div>
 
-    <!-- Header Start -->
-    <div class="container-fluid bg-primary d-flex align-items-center mb-5 py-5" id="home" style="min-height: 100vh;">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-5 px-5 pl-lg-0 pb-5 pb-lg-0">
-                    <img class="img-fluid w-100 rounded-circle shadow-sm" src="img/profilivan.jpg" alt="">
-                </div>
-                <div class="col-lg-7 text-center text-lg-left">
-                    <h3 class="text-white font-weight-normal mb-3">I'm</h3>
-                    <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke: 2px #ffffff;">Djihan Qfan Hirawan</h1>
-                    <h1 class="typed-text-output d-inline font-weight-lighter text-white"></h1>
-                    <div class="typed-text d-none">Web Designer, Web Developer, Front End Developer, Apps Designer</div>
-                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start pt-5">
-                        <a href="https://drive.google.com/file/d/13QUqBysedM4Y00apaIqVOcc2u4Zig-Yj/view?usp=sharing" class="btn btn-outline-light mr-5">Download CV</a>
-                        <button type="button" class="btn-play" data-toggle="modal"
-                            data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-target="#videoModal">
-                            <span></span>
-                        </button>
-                        <h5 class="font-weight-normal text-white m-0 ml-4 d-none d-sm-block">Play Video</h5>
-                    </div>
-                </div>
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="availability-line">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for IT &amp; Web roles · Jakarta</span>
+          </div>
+
+          <div>
+            <h1 class="hero-title" id="hero-heading">Djihan Qfan Hirawan</h1>
+            <p class="hero-role">IT Helpdesk, UI/UX Designer &amp; .NET Web Developer</p>
+          </div>
+
+          <p class="hero-summary">
+            Keeping daily IT operations reliable at Indomobil CSM Corporatama while designing clear internal tools and .NET web applications grounded in real user workflows.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://drive.google.com/file/d/13QUqBysedM4Y00apaIqVOcc2u4Zig-Yj/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="12" y1="18" x2="12" y2="12" />
+                <polyline points="9 15 12 18 15 15" />
+              </svg>
+              <span>Download CV</span>
+            </a>
+            <a href="#contact" class="btn btn--secondary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>Contact me</span>
+            </a>
+          </div>
+
+          <div class="hero-meta-bar">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Current desk</span>
+              <span class="hero-meta-value">Indomobil · CSM Corporatama</span>
             </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Previous craft</span>
+              <span class="hero-meta-value">Telkom Indonesia · UI/UX</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Education</span>
+              <span class="hero-meta-value">Binus University · Xsis .NET</span>
+            </div>
+          </div>
         </div>
-    </div>
-    <!-- Header End -->
 
+        <!-- 3D Helpdesk Workbench Viewport -->
+        <div class="workbench-frame" aria-label="Interactive 3D Helpdesk Workbench">
+          <div class="workbench-topbar">
+            <div class="workbench-title-wrap">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+              <span class="workbench-title">Helpdesk workbench</span>
+            </div>
+            <div class="workbench-topbar-right">
+              <span class="workbench-tooltip" id="workbench-tooltip">Drag to orbit · Click component</span>
+              <span class="workbench-demo-tag">Interactive demo</span>
+            </div>
+          </div>
 
-    <!-- About Start -->
-    <div class="container-fluid py-5" id="about">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">About</h1>
-                <h1 class="position-absolute text-uppercase text-primary">About Me</h1>
+          <div class="workbench-canvas-wrap" id="workbench-canvas-wrap">
+            <canvas id="helpdesk-canvas" aria-label="Interactive 3D IT Helpdesk workstation with monitor, 1U network switch, keyboard, and headset"></canvas>
+
+            <div class="workbench-live-status">
+              <div class="workbench-ticket-readout">
+                <span class="status-dot status-dot--warn" id="workbench-status-dot" aria-hidden="true"></span>
+                <span id="workbench-ticket-readout">
+                  <span class="mono-id">INC-4082</span> · <strong>VPN auth timeout on branch laptops</strong> · <span>In triage</span>
+                </span>
+              </div>
+              <span class="workbench-hint">Keys 1–4 · R reset</span>
             </div>
-            <div class="row align-items-center">
-                <div class="col-lg-5 pb-4 pb-lg-0">
-                    <img class="img-fluid rounded w-100" src="img/about.jpg" alt="">
-                </div>
-                <div class="col-lg-7">
-                    <h3 class="mb-4">UI/UX Designer & Web Developer</h3>
-                    <p>
-                        I am graduate form Binus University in 2020 with a major in computer accounting and focus for finance. I have worked as a UI/UX Designer for Telkom Indonesia for a year and have completed several projects. I am a hard worker with good competence in my field.
-                    </p>
-                    <div class="row mb-3">
-                        <div class="col-sm-6 py-2"><h6>Name: <span class="text-secondary">Djihan Qfan Hirawan</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Birthday: <span class="text-secondary">16 juni 1998</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Degree: <span class="text-secondary">Accounting Information System</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Experience: <span class="text-secondary">1,5 Years</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Phone: <span class="text-secondary">+6287782603733</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Email: <span class="text-secondary">ivan.hirawan@gmail.com</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Address: <span class="text-secondary">Jl.Utanjati rt.003/011 no.133, Kalideres, Jakarta Barat</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Freelance: <span class="text-secondary">Available</span></h6></div>
-                    </div>
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ivan.hirawan@gmail.com&su=Invitation&body=Halo,%0A%0AKami ingin mengundang Anda untuk bergabung dengan tim kami karena kami yakin bahwa bakat dan keterampilan Anda akan membantu kami mencapai tujuan perusahaan kami." class="btn btn-outline-primary mr-4">Hire Me</a>
-                    <a href="https://www.linkedin.com/in/djihan-qfan-hirawan-b38a841b1/" class="btn btn-outline-primary">Learn More</a>
-                </div>
+
+            <div class="workbench-fallback" id="workbench-fallback">
+              <p class="mono-id">WebGL preview unavailable on this device</p>
+              <p>The 3D helpdesk workstation requires WebGL support. All portfolio sections, triage workflow, and project gallery below remain fully available.</p>
             </div>
+          </div>
+
+          <div class="workbench-controls">
+            <div class="preset-group" role="group" aria-label="Camera presets">
+              <button type="button" class="preset-btn is-active" data-preset="overview" aria-pressed="true">
+                <span class="keycap">1</span>
+                <span>Overview</span>
+              </button>
+              <button type="button" class="preset-btn" data-preset="console" aria-pressed="false">
+                <span class="keycap">2</span>
+                <span>Console</span>
+              </button>
+              <button type="button" class="preset-btn" data-preset="network" aria-pressed="false">
+                <span class="keycap">3</span>
+                <span>Network</span>
+              </button>
+              <button type="button" class="preset-btn" data-preset="hardware" aria-pressed="false">
+                <span class="keycap">4</span>
+                <span>Hardware</span>
+              </button>
+            </div>
+
+            <button type="button" class="diag-btn" id="diag-trigger-btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+              <span>Run diagnostic</span>
+            </button>
+          </div>
         </div>
-    </div>
-    <!-- About End -->
+      </div>
+    </section>
 
-
-    <!-- Qualification Start -->
-    <div class="container-fluid py-5" id="qualification">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Quality</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Education & Expericence</h1>
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <span class="mono-id">SEC-01</span>
+              <span>Profile &amp; background</span>
             </div>
-            <div class="row position-relative">
-                <div class="col-lg-6">
-                    <h3 class="mb-4">Formal Education</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Accouting</h5>
-                            <p class="mb-2"><strong>SMK Mutiara bangsa</strong> | <small>2013 - 2016</small></p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Accounting information system</h5>
-                            <p class="mb-2"><strong>Bina Nusantara University</strong> | <small>2016 - 2020</small></p>
-                        </div>
-                    </div>
-                    <h3 class="mb-4">Informal Education</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">.Net Bootcamp</h5>
-                            <p class="mb-2"><strong>Xsis Academy</strong> | <small>Jun 2023 - Sept 2023</small></p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h3 class="mb-4">My Expericence</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">UI/UX Designer</h5>
-                            <p class="mb-2"><strong>Telkom Indonesia</strong> | <small>Sept 2019 - Aug 2020</small></p>
-                            <p>- Design Web both UI and UX</p>
-                            <p>- website test(Usability Test, User Acceptance, Functional Test)</p>
-                            <p>- do wording</p>
-                            <p>- finished project digital settlement</p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">IT Support</h5>
-                            <p class="mb-2"><strong>Mitra Timur Lestari (HIGHPOINT GROUP)</strong> | <small>feb 2019 - Aug 2019</small></p>
-                            <p>- Troubleshooting</p>
-                            <p>- Maintenance IT Asset</p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Manager</h5>
-                            <p class="mb-2"><strong>Pondok Rasa</strong> | <small>Feb 2021 - Jan 2023</small></p>
-                            <p>
-                                Manage expense, expenditure, human resource, and marketing
-                            </p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">IT Helpdesk</h5>
-                            <p class="mb-2"><strong>Indomobil - CSM Corporatama</strong> | <small>Nov 2023 - Present</small></p>
-                            <p>Provide technical assistance and support for incoming queries and issues related to computer systems, software, and hardware.</p>
-                            <p>Diagnose and resolve technical hardware and software issues.</p>
-                            <p>Research questions using available information resources and advise users on appropriate actions.</p>
-                            <p>Log all helpdesk interactions, categorize, prioritize, and escalate tickets when necessary.</p>
-                            <p>Follow up with users to ensure the issue has been resolved satisfactorily.</p>
-                            <p>Install, configure, and maintain computer systems and software.</p>
-                            <p>Assist with IT projects and initiatives as assigned.</p>
-                            <p>Stay current with system information, changes, and updates.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <h2 class="section-title" id="about-heading">About me</h2>
+          </div>
+          <p class="section-lead">
+            A calm bridge between frontline IT troubleshooting, enterprise interface design, and full-stack .NET implementation
+          </p>
         </div>
-    </div>
-    <!-- Qualification End -->
 
+        <div class="about-grid">
+          <div class="staff-card-stage reveal">
+            <div class="staff-card" id="staff-card">
+              <div class="staff-card-top">
+                <span class="mono-id">ID · QFH-1998</span>
+                <span class="availability-line">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span>Active IT Helpdesk</span>
+                </span>
+              </div>
+              <div class="staff-photo-wrap">
+                <img
+                  class="staff-photo"
+                  src="img/profilivan.jpg"
+                  alt="Portrait of Djihan Qfan Hirawan in a dark charcoal blazer"
+                  loading="lazy"
+                >
+              </div>
+              <div class="staff-card-footer">
+                <span>Djihan Qfan Hirawan</span>
+                <span>Jakarta Barat</span>
+              </div>
+            </div>
+          </div>
 
-    <!-- Skill Start -->
-    <!--<div class="container-fluid py-5" id="skill">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Skills</h1>
-                <h1 class="position-absolute text-uppercase text-primary">My Skills</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-md-6">
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">HTML</h6>
-                            <h6 class="font-weight-bold">95%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">CSS</h6>
-                            <h6 class="font-weight-bold">85%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">PHP</h6>
-                            <h6 class="font-weight-bold">90%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Javascript</h6>
-                            <h6 class="font-weight-bold">90%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Angular JS</h6>
-                            <h6 class="font-weight-bold">95%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Wordpress</h6>
-                            <h6 class="font-weight-bold">85%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-info" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>-->
-    <!-- Skill End -->
-
-
-    <!-- Services Start -->
-    <div class="container-fluid pt-5" id="service">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Skills</h1>
-                <h1 class="position-absolute text-uppercase text-primary">My Skills</h1>
-            </div>
-            <div class="row pb-3 text-center" >
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-laptop service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Web Design</h4>
-                    </div>
-                    <p> create visual layouts and develop design concepts for websites, utilizing design software, front-end programming, and ensuring website responsiveness and functionality.</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-laptop-code service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Web Development</h4>
-                    </div>
-                    <p>The job of a web developer involves creating, maintaining, and optimizing websites using .Net core 
-                    Framework, ensuring functionality and responsiveness</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fab fa-2x fa-android service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Apps Design</h4>
-                    </div>
-                    <p>
-                        creating the visual appearance, user interface (UI), and user experience (UX) of software applications, with a focus on making the application user-friendly, visually appealing, and functional.
-                    </p>
-                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
-                </div>
-                <!--<div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">SEO</h4>
-                    </div>
-                    <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-edit service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Content Creating</h4>
-                    </div>
-                    <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
-                </div>-->
-            </div>
-        </div>
-    </div>
-    <!-- Services End -->
-
-
-    <!-- Portfolio Start -->
-    <div class="container-fluid pt-5 pb-3" id="portfolio">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Gallery</h1>
-                <h1 class="position-absolute text-uppercase text-primary">My Portfolio</h1>
-            </div>
-            <div class="row">
-                <div class="col-12 text-center mb-2">
-                    <ul class="list-inline mb-4" id="portfolio-flters">
-                        <li class="btn btn-sm btn-outline-primary m-1 active"  data-filter="*">All</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".first">Design</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".second">Development</li>
-                        <!--<li class="btn btn-sm btn-outline-primary m-1" data-filter=".third">Marketing</li>-->
-                    </ul>
-                </div>
-            </div>
-            <div class="row portfolio-container">
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img/portfolio-9.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="img/portfolio-9.png" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img/portfolio-10.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="img/portfolio-10.png" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img/portfolio-11.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="img/portfolio-11.png" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img/portfolio-12.jpeg" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="img/portfolio-12.jpeg" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img/portfolio-13.jpeg" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="img/portfolio-13.jpeg" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!--<div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img/portfolio-1.jpg" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="img/portfolio-6.jpg" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>-->
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio End -->
-
-
-    <!-- Testimonial Start -->
-    <!--<div class="container-fluid py-5" id="testimonial">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Review</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Clients Say</h1>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="owl-carousel testimonial-carousel">
-                        <div class="text-center">
-                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
-                            <h4 class="font-weight-light mb-4">Dolor eirmod diam stet kasd sed. Aliqu rebum est eos. Rebum elitr dolore et eos labore, stet justo sed est sed. Diam sed sed dolor stet accusam amet eirmod eos, labore diam clita</h4>
-                            <img class="img-fluid rounded-circle mx-auto mb-3" src="img/testimonial-1.jpg" style="width: 80px; height: 80px;">
-                            <h5 class="font-weight-bold m-0">Client Name</h5>
-                            <span>Profession</span>
-                        </div>
-                        <div class="text-center">
-                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
-                            <h4 class="font-weight-light mb-4">Dolor eirmod diam stet kasd sed. Aliqu rebum est eos. Rebum elitr dolore et eos labore, stet justo sed est sed. Diam sed sed dolor stet accusam amet eirmod eos, labore diam clita</h4>
-                            <img class="img-fluid rounded-circle mx-auto mb-3" src="img/testimonial-2.jpg" style="width: 80px; height: 80px;">
-                            <h5 class="font-weight-bold m-0">Client Name</h5>
-                            <span>Profession</span>
-                        </div>
-                        <div class="text-center">
-                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
-                            <h4 class="font-weight-light mb-4">Dolor eirmod diam stet kasd sed. Aliqu rebum est eos. Rebum elitr dolore et eos labore, stet justo sed est sed. Diam sed sed dolor stet accusam amet eirmod eos, labore diam clita</h4>
-                            <img class="img-fluid rounded-circle mx-auto mb-3" src="img/testimonial-3.jpg" style="width: 80px; height: 80px;">
-                            <h5 class="font-weight-bold m-0">Client Name</h5>
-                            <span>Profession</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>-->
-    <!-- Testimonial End -->
-
-
-    <!-- Blog Start -->
-    <!--<div class="container-fluid pt-5" id="blog">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Blog</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Latest Blog</h1>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 mb-5">
-                    <div class="position-relative mb-4">
-                        <img class="img-fluid rounded w-100" src="img/blog-1.jpg" alt="">
-                        <div class="blog-date">
-                            <h4 class="font-weight-bold mb-n1">01</h4>
-                            <small class="text-white text-uppercase">Jan</small>
-                        </div>
-                    </div>
-                    <h5 class="font-weight-medium mb-4">Rebum lorem no eos ut ipsum diam tempor sed rebum elitr ipsum</h5>
-                    <a class="btn btn-sm btn-outline-primary py-2" href="">Read More</a>
-                </div>
-                <div class="col-lg-4 mb-5">
-                    <div class="position-relative mb-4">
-                        <img class="img-fluid rounded w-100" src="img/blog-2.jpg" alt="">
-                        <div class="blog-date">
-                            <h4 class="font-weight-bold mb-n1">01</h4>
-                            <small class="text-white text-uppercase">Jan</small>
-                        </div>
-                    </div>
-                    <h5 class="font-weight-medium mb-4">Rebum lorem no eos ut ipsum diam tempor sed rebum elitr ipsum</h5>
-                    <a class="btn btn-sm btn-outline-primary py-2" href="">Read More</a>
-                </div>
-                <div class="col-lg-4 mb-5">
-                    <div class="position-relative mb-4">
-                        <img class="img-fluid rounded w-100" src="img/blog-3.jpg" alt="">
-                        <div class="blog-date">
-                            <h4 class="font-weight-bold mb-n1">01</h4>
-                            <small class="text-white text-uppercase">Jan</small>
-                        </div>
-                    </div>
-                    <h5 class="font-weight-medium mb-4">Rebum lorem no eos ut ipsum diam tempor sed rebum elitr ipsum</h5>
-                    <a class="btn btn-sm btn-outline-primary py-2" href="">Read More</a>
-                </div>
-            </div>
-        </div>
-    </div>-->
-    <!-- Blog End -->
-
-
-    <!-- Contact Start -->
-    <div class="container-fluid py-5" id="contact">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Contact</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Contact Me</h1>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="contact-form text-center">
-                        <div id="success"></div>
-                        <form name="sentMessage" id="contactForm" novalidate="novalidate">
-                            <div class="form-row">
-                                <div class="control-group col-sm-6">
-                                    <input type="text" class="form-control p-4" id="name" placeholder="Your Name"
-                                        required="required" data-validation-required-message="Please enter your name" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="control-group col-sm-6">
-                                    <input type="email" class="form-control p-4" id="email" placeholder="Your Email"
-                                        required="required" data-validation-required-message="Please enter your email" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                            </div>
-                            <div class="control-group">
-                                <input type="text" class="form-control p-4" id="subject" placeholder="Subject"
-                                    required="required" data-validation-required-message="Please enter a subject" />
-                                <p class="help-block text-danger"></p>
-                            </div>
-                            <div class="control-group">
-                                <textarea class="form-control py-3 px-4" rows="5" id="message" placeholder="Message"
-                                    required="required"
-                                    data-validation-required-message="Please enter your message"></textarea>
-                                <p class="help-block text-danger"></p>
-                            </div>
-                            <div>
-                                <button class="btn btn-outline-primary" type="submit" id="sendMessageButton">Send
-                                    Message</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Contact End -->
-
-
-    <!-- Footer Start -->
-    <div class="container-fluid bg-primary text-white mt-5 py-5 px-sm-3 px-md-5">
-        <div class="container text-center py-5">
-            <div class="d-flex justify-content-center mb-4">
-                <!--<a class="btn btn-light btn-social mr-2" href="#"><i class="fab fa-twitter"></i></a>
-                <a class="btn btn-light btn-social mr-2" href="#"><i class="fab fa-facebook-f"></i></a>-->
-                <a class="btn btn-light btn-social mr-2" href="https://www.linkedin.com/in/djihan-qfan-hirawan-b38a841b1/"><i class="fab fa-linkedin-in"></i></a>
-                <a class="btn btn-light btn-social" href="https://www.instagram.com/qfan_hirawan/"><i class="fab fa-instagram"></i></a>
-            </div>
-            <div class="d-flex justify-content-center mb-3">
-                <a class="text-white" href="#">Privacy</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">Terms</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">FAQs</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">Help</a>
-            </div>
-            <p class="m-0">&copy; <a class="text-white font-weight-bold" href="#">Domain Name</a>. All Rights Reserved. Designed by <a class="text-white font-weight-bold" href="https://htmlcodex.com">HTML Codex</a>
+          <div class="about-content reveal">
+            <h3 class="about-heading">IT Helpdesk Specialist, UI/UX Designer &amp; .NET Web Developer</h3>
+            <p class="about-text">
+              I graduated from Bina Nusantara University in 2020 with a degree in Accounting Information System, focusing on computer accounting and financial systems. Prior to my current role in IT Helpdesk at Indomobil (CSM Corporatama), I worked as a UI/UX Designer at Telkom Indonesia delivering digital settlement interfaces, managed operations at Pondok Rasa, and completed a .NET Core Bootcamp at Xsis Academy.
             </p>
+
+            <dl class="spec-grid">
+              <div class="spec-item">
+                <dt class="spec-label">Full name</dt>
+                <dd class="spec-value">Djihan Qfan Hirawan</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">Birthday</dt>
+                <dd class="spec-value">16 June 1998</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">Degree</dt>
+                <dd class="spec-value">Accounting Information System</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">IT track</dt>
+                <dd class="spec-value">Active since 2019 · Indomobil</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">Phone</dt>
+                <dd class="spec-value">+62 877-8260-3733</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">Email</dt>
+                <dd class="spec-value">ivan.hirawan@gmail.com</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">Location</dt>
+                <dd class="spec-value">Jl. Utanjati RT.003/011 No.133, Kalideres, Jakarta Barat</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">Availability</dt>
+                <dd class="spec-value">Open for roles &amp; freelance</dd>
+              </div>
+            </dl>
+
+            <div class="about-actions">
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=ivan.hirawan@gmail.com&su=Invitation&body=Halo,%0A%0AKami%20ingin%20mengundang%20Anda%20untuk%20berdiskusi%20mengenai%20peluang%20kerja%20sama."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                <span>Hire via email</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/djihan-qfan-hirawan-b38a841b1/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                <span>LinkedIn profile</span>
+              </a>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Experience, Education & Helpdesk Runbook Section -->
+    <section class="section" id="qualification" aria-labelledby="qualification-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <span class="mono-id">SEC-02</span>
+              <span>Career log &amp; workflow</span>
+            </div>
+            <h2 class="section-title" id="qualification-heading">Education &amp; experience</h2>
+          </div>
+          <p class="section-lead">
+            Chronological work log paired with the four-step helpdesk incident workflow used in daily support operations
+          </p>
+        </div>
+
+        <div class="qual-grid">
+          <!-- Experience Log -->
+          <div>
+            <h3 class="column-heading">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+              <span>Work experience</span>
+            </h3>
+
+            <div class="log-list">
+              <article class="log-card log-card--current reveal">
+                <div class="log-card-header">
+                  <div class="log-id-group">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span class="mono-id">EXP-04 · Current</span>
+                  </div>
+                  <span class="log-period">Nov 2023 – Present</span>
+                </div>
+                <h4 class="log-role">IT Helpdesk</h4>
+                <p class="log-org">Indomobil – CSM Corporatama</p>
+                <ul class="log-points">
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Provide technical assistance and support for incoming queries and issues across computer systems, software, and hardware</span>
+                  </li>
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Diagnose and resolve technical hardware and software issues across employee workstations</span>
+                  </li>
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Research questions using internal documentation and advise users on clear next steps</span>
+                  </li>
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Log helpdesk interactions, categorize, prioritize, and escalate tickets when required</span>
+                  </li>
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Follow up with users to confirm issues are resolved satisfactorily</span>
+                  </li>
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Install, configure, maintain computer systems and software, and support assigned IT initiatives while tracking system updates</span>
+                  </li>
+                </ul>
+              </article>
+
+              <article class="log-card reveal">
+                <div class="log-card-header">
+                  <span class="mono-id">EXP-03</span>
+                  <span class="log-period">Feb 2021 – Jan 2023</span>
+                </div>
+                <h4 class="log-role">Manager</h4>
+                <p class="log-org log-org--muted">Pondok Rasa</p>
+                <ul class="log-points">
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Managed daily expenses, operational expenditure, human resources, and marketing activities</span>
+                  </li>
+                </ul>
+              </article>
+
+              <article class="log-card reveal">
+                <div class="log-card-header">
+                  <span class="mono-id">EXP-02</span>
+                  <span class="log-period">Sep 2019 – Aug 2020</span>
+                </div>
+                <h4 class="log-role">UI/UX Designer</h4>
+                <p class="log-org log-org--muted">Telkom Indonesia</p>
+                <ul class="log-points">
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Designed end-to-end web interfaces and user flows, including UI copy and wording</span>
+                  </li>
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Executed website validation across Usability, User Acceptance (UAT), and Functional testing</span>
+                  </li>
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Completed the Digital Settlement dashboard and billing statement project</span>
+                  </li>
+                </ul>
+              </article>
+
+              <article class="log-card reveal">
+                <div class="log-card-header">
+                  <span class="mono-id">EXP-01</span>
+                  <span class="log-period">Feb 2019 – Aug 2019</span>
+                </div>
+                <h4 class="log-role">IT Support</h4>
+                <p class="log-org log-org--muted">Mitra Timur Lestari (Highpoint Group)</p>
+                <ul class="log-points">
+                  <li class="log-point">
+                    <span class="log-bullet" aria-hidden="true"></span>
+                    <span>Handled day-to-day workstation troubleshooting and preventive IT asset maintenance</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right Column: Education + Interactive Helpdesk Triage Runbook -->
+          <div class="qual-side">
+            <div>
+              <h3 class="column-heading">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                <span>Education &amp; training</span>
+              </h3>
+
+              <div class="log-list">
+                <article class="log-card reveal">
+                  <div class="log-card-header">
+                    <span class="mono-id">EDU-03 · Bootcamp</span>
+                    <span class="log-period">Jun 2023 – Sep 2023</span>
+                  </div>
+                  <h4 class="log-role">.NET Bootcamp</h4>
+                  <p class="log-org log-org--muted">Xsis Academy</p>
+                </article>
+
+                <article class="log-card reveal">
+                  <div class="log-card-header">
+                    <span class="mono-id">EDU-02 · Bachelor</span>
+                    <span class="log-period">2016 – 2020</span>
+                  </div>
+                  <h4 class="log-role">Accounting Information System</h4>
+                  <p class="log-org log-org--muted">Bina Nusantara University</p>
+                </article>
+
+                <article class="log-card reveal">
+                  <div class="log-card-header">
+                    <span class="mono-id">EDU-01 · Vocational</span>
+                    <span class="log-period">2013 – 2016</span>
+                  </div>
+                  <h4 class="log-role">Accounting</h4>
+                  <p class="log-org log-org--muted">SMK Mutiara Bangsa</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- Interactive 4-Step Helpdesk Runbook -->
+            <div class="runbook-card reveal">
+              <div class="log-card-header">
+                <span class="mono-id">SOP-HD · Interactive runbook</span>
+                <span class="mono-id">4 stages</span>
+              </div>
+              <h3 class="column-heading">How I handle support tickets</h3>
+
+              <div class="runbook-tabs" role="tablist" aria-label="Helpdesk triage stages">
+                <button type="button" class="runbook-tab is-active" role="tab" aria-selected="true" data-step="01">
+                  <span class="runbook-step-num">01</span>
+                  <span>Log &amp; triage</span>
+                </button>
+                <button type="button" class="runbook-tab" role="tab" aria-selected="false" data-step="02">
+                  <span class="runbook-step-num">02</span>
+                  <span>Diagnose</span>
+                </button>
+                <button type="button" class="runbook-tab" role="tab" aria-selected="false" data-step="03">
+                  <span class="runbook-step-num">03</span>
+                  <span>Resolve &amp; escalate</span>
+                </button>
+                <button type="button" class="runbook-tab" role="tab" aria-selected="false" data-step="04">
+                  <span class="runbook-step-num">04</span>
+                  <span>Maintain &amp; follow up</span>
+                </button>
+              </div>
+
+              <div class="runbook-panel is-active" role="tabpanel" data-panel="01">
+                <h4 class="runbook-panel-title">01 · Log interactions &amp; set priority</h4>
+                <p class="runbook-panel-body">
+                  Every incoming query is recorded with device context, affected software, and business impact so recurring incidents stay traceable.
+                </p>
+                <ul class="runbook-checks">
+                  <li class="runbook-check">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Capture symptom, error code, and user scope</span>
+                  </li>
+                  <li class="runbook-check">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Categorize hardware, software, or network queue</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="runbook-panel" role="tabpanel" data-panel="02" hidden>
+                <h4 class="runbook-panel-title">02 · Isolate root cause systematically</h4>
+                <p class="runbook-panel-body">
+                  Reproduce the failure path, inspect system logs and network links, and consult verified documentation before applying changes.
+                </p>
+                <ul class="runbook-checks">
+                  <li class="runbook-check">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Verify hardware health, drivers, and connectivity</span>
+                  </li>
+                  <li class="runbook-check">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Advise users clearly when self-service steps apply</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="runbook-panel" role="tabpanel" data-panel="03" hidden>
+                <h4 class="runbook-panel-title">03 · Execute fix or clean escalation</h4>
+                <p class="runbook-panel-body">
+                  Apply tested repairs directly on site or remotely, and escalate infrastructure-level faults with clean diagnostic notes.
+                </p>
+                <ul class="runbook-checks">
+                  <li class="runbook-check">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Install, patch, or reconfigure affected software</span>
+                  </li>
+                  <li class="runbook-check">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Escalate tier-2/3 incidents with reproduction steps</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="runbook-panel" role="tabpanel" data-panel="04" hidden>
+                <h4 class="runbook-panel-title">04 · Verify resolution &amp; asset hygiene</h4>
+                <p class="runbook-panel-body">
+                  Confirm directly with the user that work can resume, document the fix, and keep IT assets updated against future regressions.
+                </p>
+                <ul class="runbook-checks">
+                  <li class="runbook-check">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Follow up before marking any ticket closed</span>
+                  </li>
+                  <li class="runbook-check">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Track OS updates, patches, and asset inventory</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="service" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <span class="mono-id">SEC-03</span>
+              <span>Core capabilities</span>
+            </div>
+            <h2 class="section-title" id="skills-heading">My skills</h2>
+          </div>
+          <p class="section-lead">
+            Practical technical support paired with interface design and .NET web engineering
+          </p>
+        </div>
+
+        <!-- Lead Card: IT Helpdesk & Technical Support -->
+        <article class="skills-lead-card reveal">
+          <div class="skills-lead-info">
+            <div class="skill-icon-row">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+                </svg>
+              </span>
+              <span class="mono-id">Primary focus · Indomobil</span>
+            </div>
+            <h3 class="skill-card-title">IT Helpdesk &amp; Technical Support</h3>
+            <p class="skill-card-desc">
+              End-to-end technical assistance covering workstation diagnostics, ticket triage, system provisioning, software rollout, and preventive IT asset maintenance.
+            </p>
+          </div>
+
+          <div class="capability-grid">
+            <div class="capability-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+              <span>Hardware &amp; software diagnostics</span>
+            </div>
+            <div class="capability-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 11l3 3L22 4" />
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+              </svg>
+              <span>Ticket logging &amp; prioritization</span>
+            </div>
+            <div class="capability-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="8" rx="2" />
+                <rect x="2" y="14" width="20" height="8" rx="2" />
+                <line x1="6" y1="6" x2="6.01" y2="6" />
+                <line x1="6" y1="18" x2="6.01" y2="18" />
+              </svg>
+              <span>Workstation setup &amp; patching</span>
+            </div>
+            <div class="capability-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="16" x2="12" y2="12" />
+                <line x1="12" y1="8" x2="12.01" y2="8" />
+              </svg>
+              <span>User guidance &amp; escalation</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 Supporting Skill Cards -->
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon-row">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <line x1="3" y1="9" x2="21" y2="9" />
+                  <line x1="9" y1="21" x2="9" y2="9" />
+                </svg>
+              </span>
+              <span class="mono-id">SKL-01</span>
+            </div>
+            <h3 class="skill-card-title">Web Design</h3>
+            <p class="skill-card-desc">
+              Designing clean visual layouts, responsive page hierarchies, and front-end structure tailored to operational dashboards and business tools.
+            </p>
+            <div class="skill-tag-row">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">Responsive</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon-row">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <span class="mono-id">SKL-02</span>
+            </div>
+            <h3 class="skill-card-title">Web Development</h3>
+            <p class="skill-card-desc">
+              Building, maintaining, and testing web applications with the .NET Core framework, structured catalog modules, and relational data tables.
+            </p>
+            <div class="skill-tag-row">
+              <span class="skill-tag">.NET Core</span>
+              <span class="skill-tag">C#</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon-row">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" />
+                </svg>
+              </span>
+              <span class="mono-id">SKL-03</span>
+            </div>
+            <h3 class="skill-card-title">Apps &amp; UI/UX Design</h3>
+            <p class="skill-card-desc">
+              Crafting user interfaces, micro-copy, usability tests, and functional verification so software remains legible and predictable for end users.
+            </p>
+            <div class="skill-tag-row">
+              <span class="skill-tag">UI/UX</span>
+              <span class="skill-tag">Usability Test</span>
+              <span class="skill-tag">UAT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section class="section" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <span class="mono-id">SEC-04</span>
+              <span>Selected deliverables</span>
+            </div>
+            <h2 class="section-title" id="portfolio-heading">My portfolio</h2>
+          </div>
+          <p class="section-lead">
+            Interface designs and .NET web modules completed across Telkom Indonesia and Xsis Academy
+          </p>
+        </div>
+
+        <div class="portfolio-toolbar">
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">UI/UX Design</button>
+            <button type="button" class="filter-btn" data-filter="dev" aria-pressed="false">.NET Development</button>
+          </div>
+          <span class="portfolio-count" id="portfolio-count">Showing 6 of 6</span>
+        </div>
+
+        <div class="portfolio-grid">
+          <article
+            class="project-card reveal"
+            data-category="design"
+            data-id="PRJ-01"
+            data-title="Settlement Quick Dashboard"
+            data-origin="Telkom Indonesia"
+            data-label="UI/UX Design"
+            data-src="img/portfolio-10.png"
+            data-desc="Financial settlement dashboard displaying billed invoices, bad debt ratio, revenue target progress, and monthly net income visualization."
+          >
+            <button type="button" class="project-thumb-btn" data-open-lightbox aria-label="Inspect Settlement Quick Dashboard">
+              <div class="project-thumb-wrap">
+                <img class="project-thumb" src="img/portfolio-10.png" alt="Telkom Indonesia Settlement Quick Dashboard UI" loading="lazy">
+              </div>
+            </button>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-id">PRJ-01 · Telkom Indonesia</span>
+                <span class="project-category">UI/UX Design</span>
+              </div>
+              <h3 class="project-title">Settlement Quick Dashboard</h3>
+              <p class="project-desc">Billing KPIs, bad-debt ratio cards, and monthly net income chart for digital settlement operations.</p>
+              <button type="button" class="project-open-link" data-open-lightbox>
+                <span>Inspect screen</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-category="design"
+            data-id="PRJ-02"
+            data-title="Billing Statement Console"
+            data-origin="Telkom Indonesia"
+            data-label="UI/UX Design"
+            data-src="img/portfolio-9.png"
+            data-desc="Enterprise billing statement list with date-range search, status badges (confirmed, invoiced, paid), and Excel export controls."
+          >
+            <button type="button" class="project-thumb-btn" data-open-lightbox aria-label="Inspect Billing Statement Console">
+              <div class="project-thumb-wrap">
+                <img class="project-thumb" src="img/portfolio-9.png" alt="Billing Statement Console UI" loading="lazy">
+              </div>
+            </button>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-id">PRJ-02 · Telkom Indonesia</span>
+                <span class="project-category">UI/UX Design</span>
+              </div>
+              <h3 class="project-title">Billing Statement Console</h3>
+              <p class="project-desc">Searchable multi-column billing ledger tracking document numbers, due dates, and delivery status.</p>
+              <button type="button" class="project-open-link" data-open-lightbox>
+                <span>Inspect screen</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-category="design"
+            data-id="PRJ-03"
+            data-title="Digital Settlement Invoice"
+            data-origin="Telkom Indonesia"
+            data-label="UI/UX Design"
+            data-src="img/portfolio-8.png"
+            data-desc="System-generated billing invoice layout including item breakdown, tax calculation, bank transfer details, and electronic stamp clearance."
+          >
+            <button type="button" class="project-thumb-btn" data-open-lightbox aria-label="Inspect Digital Settlement Invoice">
+              <div class="project-thumb-wrap">
+                <img class="project-thumb" src="img/portfolio-8.png" alt="Digital Settlement Invoice layout" loading="lazy">
+              </div>
+            </button>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-id">PRJ-03 · Telkom Indonesia</span>
+                <span class="project-category">UI/UX Design</span>
+              </div>
+              <h3 class="project-title">Digital Settlement Invoice</h3>
+              <p class="project-desc">Print-ready invoice layout with tax summary, bank settlement details, and digital stamp block.</p>
+              <button type="button" class="project-open-link" data-open-lightbox>
+                <span>Inspect screen</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-category="design"
+            data-id="PRJ-04"
+            data-title="Cari Sparingan Concept"
+            data-origin="Product &amp; Motion"
+            data-label="UI/UX Design"
+            data-src="img/portfolio-11.png"
+            data-desc="Match-finding product concept presentation and animated explainer storyboard created for Cari Sparingan."
+          >
+            <button type="button" class="project-thumb-btn" data-open-lightbox aria-label="Inspect Cari Sparingan Concept">
+              <div class="project-thumb-wrap">
+                <img class="project-thumb" src="img/portfolio-11.png" alt="Cari Sparingan product explainer frame" loading="lazy">
+              </div>
+            </button>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-id">PRJ-04 · Product Concept</span>
+                <span class="project-category">UI/UX Design</span>
+              </div>
+              <h3 class="project-title">Cari Sparingan Concept</h3>
+              <p class="project-desc">Visual identity and product explainer storyboard built around opponent matchmaking.</p>
+              <button type="button" class="project-open-link" data-open-lightbox>
+                <span>Inspect screen</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-category="dev"
+            data-id="PRJ-05"
+            data-title="Adminmart Product Catalog"
+            data-origin="Xsis .NET Bootcamp"
+            data-label=".NET Development"
+            data-src="img/portfolio-12.jpeg"
+            data-desc=".NET Core MVC storefront catalog view featuring live product totals, price estimation cards, and transaction cart integration."
+          >
+            <button type="button" class="project-thumb-btn" data-open-lightbox aria-label="Inspect Adminmart Product Catalog">
+              <div class="project-thumb-wrap">
+                <img class="project-thumb" src="img/portfolio-12.jpeg" alt="Adminmart .NET Core Product Catalog page" loading="lazy">
+              </div>
+            </button>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-id">PRJ-05 · Xsis .NET Core</span>
+                <span class="project-category">.NET Development</span>
+              </div>
+              <h3 class="project-title">Adminmart Product Catalog</h3>
+              <p class="project-desc">.NET Core catalog module with real-time stock display, summary metrics, and cart workflow.</p>
+              <button type="button" class="project-open-link" data-open-lightbox>
+                <span>Inspect screen</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-category="dev"
+            data-id="PRJ-06"
+            data-title="Adminmart Inventory Table"
+            data-origin="Xsis .NET Bootcamp"
+            data-label=".NET Development"
+            data-src="img/portfolio-13.jpeg"
+            data-desc="Master-detail inventory CRUD table built with .NET Core, supporting category/variant filtering, inline search, and record actions."
+          >
+            <button type="button" class="project-thumb-btn" data-open-lightbox aria-label="Inspect Adminmart Inventory Table">
+              <div class="project-thumb-wrap">
+                <img class="project-thumb" src="img/portfolio-13.jpeg" alt="Adminmart .NET Core Inventory CRUD table" loading="lazy">
+              </div>
+            </button>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-id">PRJ-06 · Xsis .NET Core</span>
+                <span class="project-category">.NET Development</span>
+              </div>
+              <h3 class="project-title">Adminmart Inventory Table</h3>
+              <p class="project-desc">Master product CRUD console with category and variant indexing, search bar, and row actions.</p>
+              <button type="button" class="project-open-link" data-open-lightbox>
+                <span>Inspect screen</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <span class="mono-id">SEC-05</span>
+              <span>Reach out</span>
+            </div>
+            <h2 class="section-title" id="contact-heading">Contact me</h2>
+          </div>
+          <p class="section-lead">
+            Log an inquiry ticket below or contact me directly for IT Helpdesk, UI/UX design, or web development opportunities
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="channel-list reveal">
+            <div class="channel-card">
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="channel-label">Email</div>
+                  <div class="channel-value">ivan.hirawan@gmail.com</div>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" data-copy="ivan.hirawan@gmail.com">
+                <span class="copy-label">Copy</span>
+              </button>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="channel-label">Phone &amp; WhatsApp</div>
+                  <div class="channel-value">+62 877-8260-3733</div>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+6287782603733">
+                <span class="copy-label">Copy</span>
+              </button>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="channel-label">Location</div>
+                  <div class="channel-value">Kalideres, Jakarta Barat</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="channel-label">LinkedIn</div>
+                  <a href="https://www.linkedin.com/in/djihan-qfan-hirawan-b38a841b1/" target="_blank" rel="noopener noreferrer" class="channel-value">djihan-qfan-hirawan</a>
+                </div>
+              </div>
+              <a href="https://www.linkedin.com/in/djihan-qfan-hirawan-b38a841b1/" target="_blank" rel="noopener noreferrer" class="copy-btn">Open</a>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="channel-label">Instagram</div>
+                  <a href="https://www.instagram.com/qfan_hirawan/" target="_blank" rel="noopener noreferrer" class="channel-value">@qfan_hirawan</a>
+                </div>
+              </div>
+              <a href="https://www.instagram.com/qfan_hirawan/" target="_blank" rel="noopener noreferrer" class="copy-btn">Open</a>
+            </div>
+          </div>
+
+          <div class="ticket-form-card reveal">
+            <div class="ticket-form-head">
+              <h3 class="ticket-form-title">New inquiry ticket</h3>
+              <span class="mono-id">Queue · Direct</span>
+            </div>
+
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field form-field--full">
+                  <span class="form-label">Topic</span>
+                  <div class="topic-pills">
+                    <label class="topic-pill">
+                      <input type="radio" name="topic" value="IT Helpdesk support" checked>
+                      <span>IT Helpdesk support</span>
+                    </label>
+                    <label class="topic-pill">
+                      <input type="radio" name="topic" value="UI/UX Design">
+                      <span>UI/UX Design</span>
+                    </label>
+                    <label class="topic-pill">
+                      <input type="radio" name="topic" value=".NET Web Development">
+                      <span>.NET Web Development</span>
+                    </label>
+                    <label class="topic-pill">
+                      <input type="radio" name="topic" value="Job opportunity">
+                      <span>Job opportunity</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="ticket-name">Your name</label>
+                  <input type="text" class="form-control" id="ticket-name" name="name" placeholder="Name" required>
+                  <span class="field-error" id="ticket-name-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="ticket-email">Your email</label>
+                  <input type="email" class="form-control" id="ticket-email" name="email" placeholder="name@company.com" required>
+                  <span class="field-error" id="ticket-email-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="ticket-subject">Subject</label>
+                  <input type="text" class="form-control" id="ticket-subject" name="subject" placeholder="Short summary" required>
+                  <span class="field-error" id="ticket-subject-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="ticket-message">Message</label>
+                  <textarea class="form-control" id="ticket-message" name="message" rows="4" placeholder="Project scope, IT support request, or interview details" required></textarea>
+                  <span class="field-error" id="ticket-message-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <span class="form-note">Generates a structured ticket draft ready to send via email</span>
+                <button type="submit" class="btn btn--primary">Prepare inquiry ticket</button>
+              </div>
+            </form>
+
+            <div class="ticket-confirmation" id="ticket-confirmation" aria-live="polite">
+              <div class="ticket-conf-head">
+                <span class="ticket-conf-title">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
+                  </svg>
+                  <span>Ticket draft prepared</span>
+                </span>
+                <span class="mono-id" id="conf-ticket-id">REQ-1000</span>
+              </div>
+              <p class="ticket-conf-body" id="conf-summary"></p>
+              <div class="ticket-conf-actions">
+                <a href="#" id="conf-gmail-btn" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Open in Gmail</a>
+                <a href="#" id="conf-mailto-btn" class="btn btn--secondary btn--sm">Open mail app</a>
+                <button type="button" id="conf-copy-btn" class="btn btn--quiet btn--sm">Copy summary</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quiet Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Djihan Qfan Hirawan · Jakarta Barat</p>
+      <div class="footer-links">
+        <a href="https://github.com/qfanhirawan" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/djihan-qfan-hirawan-b38a841b1/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+        <a href="https://www.instagram.com/qfan_hirawan/" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a>
+        <a href="#home" class="footer-link">
+          <span>Back to top</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5" />
+            <polyline points="5 12 12 5 19 12" />
+          </svg>
+        </a>
+      </div>
     </div>
-    <!-- Footer End -->
+  </footer>
 
-    <!-- Scroll to Bottom -->
-    <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
+  <!-- Accessible Portfolio Lightbox -->
+  <div class="lightbox" id="portfolio-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <div class="lightbox-head">
+        <div class="lightbox-title-wrap">
+          <span class="mono-id" id="lightbox-id">PRJ-01</span>
+          <h3 class="lightbox-title" id="lightbox-title">Project preview</h3>
+        </div>
+        <div class="lightbox-actions">
+          <button type="button" class="icon-btn" id="lightbox-prev" aria-label="Previous project">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="lightbox-next" aria-label="Next project">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="lightbox-close" aria-label="Close preview">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
 
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-outline-dark px-0 back-to-top"><i class="fa fa-angle-double-up"></i></a>
+      <div class="lightbox-stage">
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      </div>
 
+      <div class="lightbox-foot">
+        <span id="lightbox-desc"></span>
+        <span class="mono-id" id="lightbox-meta"></span>
+      </div>
+    </div>
+  </div>
 
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/typed/typed.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
-
-    <!-- Contact Javascript File -->
-    <script src="mail/jqBootstrapValidation.min.js"></script>
-    <script src="mail/contact.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+  <script type="module" src="js/helpdesk-3d.js"></script>
+  <script defer src="js/portfolio.js"></script>
 </body>
 
 </html>
