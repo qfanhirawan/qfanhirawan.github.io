@@ -742,24 +742,105 @@
             <h2 class="section-title" id="portfolio-heading">My portfolio</h2>
           </div>
           <p class="section-lead">
-            Interface designs and .NET web modules completed across Telkom Indonesia and Xsis Academy
+            Production retail web apps for Shinemart alongside enterprise UI/UX and .NET modules from Telkom Indonesia and Xsis Academy
           </p>
         </div>
 
         <div class="portfolio-toolbar">
           <div class="filter-group" role="group" aria-label="Filter projects by category">
             <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; POS</button>
             <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">UI/UX Design</button>
             <button type="button" class="filter-btn" data-filter="dev" aria-pressed="false">.NET Development</button>
           </div>
-          <span class="portfolio-count" id="portfolio-count">Showing 6 of 6</span>
+          <span class="portfolio-count" id="portfolio-count">Showing 8 of 8</span>
         </div>
 
-        <div class="portfolio-grid">
+        <div class="portfolio-featured" id="portfolio-featured">
+          <article
+            class="project-card project-card--featured reveal"
+            data-category="web"
+            data-id="PRJ-01"
+            data-title="Shinemart Digital Storefront"
+            data-origin="Shinemart · Live"
+            data-label="Web &amp; POS"
+            data-src="img/portfolio-shinemart.png"
+            data-live-url="https://shinemart.id"
+            data-desc="Live minimarket and frozen food storefront at shinemart.id featuring 1,300+ products across 14 categories, daily promos, cart total estimator, and 1-click WhatsApp cashier checkout."
+          >
+            <button type="button" class="project-thumb-btn" data-open-lightbox aria-label="Inspect Shinemart Digital Storefront">
+              <div class="project-thumb-wrap">
+                <img class="project-thumb" src="img/portfolio-shinemart.png" alt="Live storefront UI of shinemart.id Minimarket and Frozen Food catalog" loading="lazy">
+              </div>
+            </button>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-id">PRJ-01 · Shinemart · Live</span>
+                <span class="project-category">Web &amp; POS</span>
+              </div>
+              <h3 class="project-title">Shinemart Digital Storefront</h3>
+              <p class="project-desc">Live minimarket and frozen food storefront at shinemart.id with 1,300+ products across 14 categories, daily promos, cart estimator, and 1-click WhatsApp cashier checkout.</p>
+              <div class="project-actions">
+                <button type="button" class="project-open-link" data-open-lightbox>
+                  <span>Inspect screen</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </button>
+                <a href="https://shinemart.id" target="_blank" rel="noopener noreferrer" class="project-ext-link">
+                  <span>Visit shinemart.id</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="project-card project-card--featured reveal"
+            data-category="web"
+            data-id="PRJ-02"
+            data-title="POS Shinemart"
+            data-origin="Shinemart · Private Repo"
+            data-label="Web &amp; POS"
+            data-src="img/portfolio-pos-shinemart.png"
+            data-desc="JavaScript Point of Sale web application built for Shinemart daily cashier checkout and retail operations, paired with the shinemart.id catalog ecosystem."
+          >
+            <button type="button" class="project-thumb-btn" data-open-lightbox aria-label="Inspect POS Shinemart">
+              <div class="project-thumb-wrap">
+                <img class="project-thumb" src="img/portfolio-pos-shinemart.png" alt="POS Shinemart cashier terminal interface preview" loading="lazy">
+              </div>
+            </button>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-id">PRJ-02 · Shinemart · Private Repo</span>
+                <span class="project-category">Web &amp; POS</span>
+              </div>
+              <h3 class="project-title">POS Shinemart</h3>
+              <p class="project-desc">JavaScript Point of Sale web application built for Shinemart daily cashier checkout and retail operations, paired with the shinemart.id catalog ecosystem.</p>
+              <div class="project-actions">
+                <button type="button" class="project-open-link" data-open-lightbox>
+                  <span>Inspect preview</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </button>
+                <span class="mono-id">Private repo · JavaScript</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
           <article
             class="project-card reveal"
             data-category="design"
-            data-id="PRJ-01"
+            data-id="PRJ-03"
             data-title="Settlement Quick Dashboard"
             data-origin="Telkom Indonesia"
             data-label="UI/UX Design"
@@ -773,25 +854,27 @@
             </button>
             <div class="project-body">
               <div class="project-meta">
-                <span class="mono-id">PRJ-01 · Telkom Indonesia</span>
+                <span class="mono-id">PRJ-03 · Telkom Indonesia</span>
                 <span class="project-category">UI/UX Design</span>
               </div>
               <h3 class="project-title">Settlement Quick Dashboard</h3>
               <p class="project-desc">Billing KPIs, bad-debt ratio cards, and monthly net income chart for digital settlement operations.</p>
-              <button type="button" class="project-open-link" data-open-lightbox>
-                <span>Inspect screen</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </button>
+              <div class="project-actions">
+                <button type="button" class="project-open-link" data-open-lightbox>
+                  <span>Inspect screen</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
 
           <article
             class="project-card reveal"
             data-category="design"
-            data-id="PRJ-02"
+            data-id="PRJ-04"
             data-title="Billing Statement Console"
             data-origin="Telkom Indonesia"
             data-label="UI/UX Design"
@@ -805,25 +888,27 @@
             </button>
             <div class="project-body">
               <div class="project-meta">
-                <span class="mono-id">PRJ-02 · Telkom Indonesia</span>
+                <span class="mono-id">PRJ-04 · Telkom Indonesia</span>
                 <span class="project-category">UI/UX Design</span>
               </div>
               <h3 class="project-title">Billing Statement Console</h3>
               <p class="project-desc">Searchable multi-column billing ledger tracking document numbers, due dates, and delivery status.</p>
-              <button type="button" class="project-open-link" data-open-lightbox>
-                <span>Inspect screen</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </button>
+              <div class="project-actions">
+                <button type="button" class="project-open-link" data-open-lightbox>
+                  <span>Inspect screen</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
 
           <article
             class="project-card reveal"
             data-category="design"
-            data-id="PRJ-03"
+            data-id="PRJ-05"
             data-title="Digital Settlement Invoice"
             data-origin="Telkom Indonesia"
             data-label="UI/UX Design"
@@ -837,25 +922,27 @@
             </button>
             <div class="project-body">
               <div class="project-meta">
-                <span class="mono-id">PRJ-03 · Telkom Indonesia</span>
+                <span class="mono-id">PRJ-05 · Telkom Indonesia</span>
                 <span class="project-category">UI/UX Design</span>
               </div>
               <h3 class="project-title">Digital Settlement Invoice</h3>
               <p class="project-desc">Print-ready invoice layout with tax summary, bank settlement details, and digital stamp block.</p>
-              <button type="button" class="project-open-link" data-open-lightbox>
-                <span>Inspect screen</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </button>
+              <div class="project-actions">
+                <button type="button" class="project-open-link" data-open-lightbox>
+                  <span>Inspect screen</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
 
           <article
             class="project-card reveal"
             data-category="design"
-            data-id="PRJ-04"
+            data-id="PRJ-06"
             data-title="Cari Sparingan Concept"
             data-origin="Product &amp; Motion"
             data-label="UI/UX Design"
@@ -869,25 +956,27 @@
             </button>
             <div class="project-body">
               <div class="project-meta">
-                <span class="mono-id">PRJ-04 · Product Concept</span>
+                <span class="mono-id">PRJ-06 · Product Concept</span>
                 <span class="project-category">UI/UX Design</span>
               </div>
               <h3 class="project-title">Cari Sparingan Concept</h3>
               <p class="project-desc">Visual identity and product explainer storyboard built around opponent matchmaking.</p>
-              <button type="button" class="project-open-link" data-open-lightbox>
-                <span>Inspect screen</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </button>
+              <div class="project-actions">
+                <button type="button" class="project-open-link" data-open-lightbox>
+                  <span>Inspect screen</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
 
           <article
             class="project-card reveal"
             data-category="dev"
-            data-id="PRJ-05"
+            data-id="PRJ-07"
             data-title="Adminmart Product Catalog"
             data-origin="Xsis .NET Bootcamp"
             data-label=".NET Development"
@@ -901,25 +990,27 @@
             </button>
             <div class="project-body">
               <div class="project-meta">
-                <span class="mono-id">PRJ-05 · Xsis .NET Core</span>
+                <span class="mono-id">PRJ-07 · Xsis .NET Core</span>
                 <span class="project-category">.NET Development</span>
               </div>
               <h3 class="project-title">Adminmart Product Catalog</h3>
               <p class="project-desc">.NET Core catalog module with real-time stock display, summary metrics, and cart workflow.</p>
-              <button type="button" class="project-open-link" data-open-lightbox>
-                <span>Inspect screen</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </button>
+              <div class="project-actions">
+                <button type="button" class="project-open-link" data-open-lightbox>
+                  <span>Inspect screen</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
 
           <article
             class="project-card reveal"
             data-category="dev"
-            data-id="PRJ-06"
+            data-id="PRJ-08"
             data-title="Adminmart Inventory Table"
             data-origin="Xsis .NET Bootcamp"
             data-label=".NET Development"
@@ -933,18 +1024,20 @@
             </button>
             <div class="project-body">
               <div class="project-meta">
-                <span class="mono-id">PRJ-06 · Xsis .NET Core</span>
+                <span class="mono-id">PRJ-08 · Xsis .NET Core</span>
                 <span class="project-category">.NET Development</span>
               </div>
               <h3 class="project-title">Adminmart Inventory Table</h3>
               <p class="project-desc">Master product CRUD console with category and variant indexing, search bar, and row actions.</p>
-              <button type="button" class="project-open-link" data-open-lightbox>
-                <span>Inspect screen</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </button>
+              <div class="project-actions">
+                <button type="button" class="project-open-link" data-open-lightbox>
+                  <span>Inspect screen</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </article>
         </div>
@@ -1192,7 +1285,10 @@
 
       <div class="lightbox-foot">
         <span id="lightbox-desc"></span>
-        <span class="mono-id" id="lightbox-meta"></span>
+        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+          <a id="lightbox-live-link" class="project-ext-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Visit live site</a>
+          <span class="mono-id" id="lightbox-meta"></span>
+        </div>
       </div>
     </div>
   </div>

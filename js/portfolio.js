@@ -127,15 +127,27 @@
      ------------------------------------------------------------------------ */
   const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
   const projectCards = Array.from(document.querySelectorAll('.project-card'));
+  const featuredGrid = document.getElementById('portfolio-featured');
+  const standardGrid = document.getElementById('portfolio-grid');
   const portfolioCountEl = document.getElementById('portfolio-count');
 
   function applyPortfolioFilter(filterValue) {
     let visibleCount = 0;
+    let featuredVisible = 0;
+    let standardVisible = 0;
+
     projectCards.forEach((card) => {
       const matches = filterValue === 'all' || card.dataset.category === filterValue;
       card.hidden = !matches;
-      if (matches) visibleCount += 1;
+      if (matches) {
+        visibleCount += 1;
+        if (featuredGrid && featuredGrid.contains(card)) featuredVisible += 1;
+        if (standardGrid && standardGrid.contains(card)) standardVisible += 1;
+      }
     });
+
+    if (featuredGrid) featuredGrid.hidden = featuredVisible === 0;
+    if (standardGrid) standardGrid.hidden = standardVisible === 0;
 
     if (portfolioCountEl) {
       portfolioCountEl.textContent = `Showing ${visibleCount} of ${projectCards.length}`;
@@ -159,6 +171,7 @@
   const lightboxTitle = document.getElementById('lightbox-title');
   const lightboxDesc = document.getElementById('lightbox-desc');
   const lightboxMeta = document.getElementById('lightbox-meta');
+  const lightboxLiveLink = document.getElementById('lightbox-live-link');
   const lightboxClose = document.getElementById('lightbox-close');
   const lightboxPrev = document.getElementById('lightbox-prev');
   const lightboxNext = document.getElementById('lightbox-next');
@@ -178,6 +191,17 @@
     if (lightboxTitle) lightboxTitle.textContent = card.dataset.title || '';
     if (lightboxDesc) lightboxDesc.textContent = card.dataset.desc || '';
     if (lightboxMeta) lightboxMeta.textContent = `${card.dataset.origin || ''} · ${card.dataset.label || ''}`;
+    if (lightboxLiveLink) {
+      const liveUrl = card.dataset.liveUrl || '';
+      if (liveUrl) {
+        lightboxLiveLink.href = liveUrl;
+        lightboxLiveLink.textContent = `Visit ${new URL(liveUrl).hostname}`;
+        lightboxLiveLink.hidden = false;
+      } else {
+        lightboxLiveLink.hidden = true;
+        lightboxLiveLink.removeAttribute('href');
+      }
+    }
   }
 
   function openLightbox(card, triggerEl) {
