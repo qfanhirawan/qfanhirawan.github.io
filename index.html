@@ -140,16 +140,20 @@
     <section class="section" id="about" aria-labelledby="about-heading">
       <div class="container">
         <div class="section-header">
-          <div>
+          <div class="section-header-main">
             <div class="section-kicker">
               <span class="mono-id">SEC-01</span>
               <span>Profile &amp; background</span>
             </div>
             <h2 class="section-title" id="about-heading">About me</h2>
+            <p class="section-lead">
+              A calm bridge between frontline IT troubleshooting, enterprise interface design, and full-stack .NET implementation
+            </p>
           </div>
-          <p class="section-lead">
-            A calm bridge between frontline IT troubleshooting, enterprise interface design, and full-stack .NET implementation
-          </p>
+          <div class="section-3d-badge">
+            <canvas class="section-3d-canvas" data-scene="about" aria-label="Interactive 3D IT access ID card"></canvas>
+            <span class="section-3d-label">3D · ID badge</span>
+          </div>
         </div>
 
         <div class="about-grid">
@@ -157,9 +161,9 @@
             <div class="staff-card" id="staff-card">
               <div class="staff-card-top">
                 <span class="mono-id">ID · QFH-1998</span>
-                <span class="availability-line">
+                <span class="staff-status-inline">
                   <span class="status-dot" aria-hidden="true"></span>
-                  <span>Active IT Helpdesk</span>
+                  <span>Active</span>
                 </span>
               </div>
               <div class="staff-photo-wrap">
@@ -171,8 +175,8 @@
                 >
               </div>
               <div class="staff-card-footer">
-                <span>Djihan Qfan Hirawan</span>
-                <span>Jakarta Barat</span>
+                <span>Qfan Hirawan</span>
+                <span>Jakarta</span>
               </div>
             </div>
           </div>
@@ -254,16 +258,20 @@
     <section class="section" id="qualification" aria-labelledby="qualification-heading">
       <div class="container">
         <div class="section-header">
-          <div>
+          <div class="section-header-main">
             <div class="section-kicker">
               <span class="mono-id">SEC-02</span>
               <span>Career log &amp; workflow</span>
             </div>
             <h2 class="section-title" id="qualification-heading">Education &amp; experience</h2>
+            <p class="section-lead">
+              Chronological work log paired with the four-step helpdesk incident workflow used in daily support operations
+            </p>
           </div>
-          <p class="section-lead">
-            Chronological work log paired with the four-step helpdesk incident workflow used in daily support operations
-          </p>
+          <div class="section-3d-badge">
+            <canvas class="section-3d-canvas" data-scene="experience" aria-label="Interactive 3D stepped career and server stack"></canvas>
+            <span class="section-3d-label">3D · Experience</span>
+          </div>
         </div>
 
         <div class="qual-grid">
@@ -278,7 +286,7 @@
             </h3>
 
             <div class="log-list">
-              <article class="log-card log-card--current reveal">
+              <article class="log-card log-card--current reveal" data-tilt-3d>
                 <div class="log-card-header">
                   <div class="log-id-group">
                     <span class="status-dot" aria-hidden="true"></span>
@@ -374,13 +382,19 @@
           <!-- Right Column: Education + Interactive Helpdesk Triage Runbook -->
           <div class="qual-side">
             <div>
-              <h3 class="column-heading">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
-                </svg>
-                <span>Education &amp; training</span>
-              </h3>
+              <div class="training-header-row">
+                <h3 class="column-heading">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                  </svg>
+                  <span>Education &amp; training</span>
+                </h3>
+                <div class="section-3d-badge section-3d-badge--compact">
+                  <canvas class="section-3d-canvas" data-scene="training" aria-label="Interactive 3D training mortarboard and manual"></canvas>
+                  <span class="section-3d-label">3D · Training</span>
+                </div>
+              </div>
 
               <div class="log-list">
                 <article class="log-card reveal">
@@ -413,7 +427,7 @@
             </div>
 
             <!-- Interactive 4-Step Helpdesk Runbook -->
-            <div class="runbook-card reveal">
+            <div class="runbook-card reveal" data-tilt-3d>
               <div class="log-card-header">
                 <span class="mono-id">SOP-HD · Interactive runbook</span>
                 <span class="mono-id">4 stages</span>
@@ -532,20 +546,24 @@
     <section class="section" id="service" aria-labelledby="skills-heading">
       <div class="container">
         <div class="section-header">
-          <div>
+          <div class="section-header-main">
             <div class="section-kicker">
               <span class="mono-id">SEC-03</span>
               <span>Core capabilities</span>
             </div>
             <h2 class="section-title" id="skills-heading">My skills</h2>
+            <p class="section-lead">
+              Practical technical support paired with interface design and .NET web engineering
+            </p>
           </div>
-          <p class="section-lead">
-            Practical technical support paired with interface design and .NET web engineering
-          </p>
+          <div class="section-3d-badge">
+            <canvas class="section-3d-canvas" data-scene="skills" aria-label="Interactive 3D diagnostic gyro"></canvas>
+            <span class="section-3d-label">3D · Skills</span>
+          </div>
         </div>
 
         <!-- Lead Card: IT Helpdesk & Technical Support -->
-        <article class="skills-lead-card reveal">
+        <article class="skills-lead-card reveal" data-tilt-3d>
           <div class="skills-lead-info">
             <div class="skill-icon-row">
               <span class="skill-icon-box" aria-hidden="true">
@@ -598,7 +616,7 @@
 
         <!-- 3 Supporting Skill Cards -->
         <div class="skills-grid">
-          <article class="skill-card reveal">
+          <article class="skill-card reveal" data-tilt-3d>
             <div class="skill-icon-row">
               <span class="skill-icon-box" aria-hidden="true">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
@@ -620,7 +638,7 @@
             </div>
           </article>
 
-          <article class="skill-card reveal">
+          <article class="skill-card reveal" data-tilt-3d>
             <div class="skill-icon-row">
               <span class="skill-icon-box" aria-hidden="true">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
@@ -641,7 +659,7 @@
             </div>
           </article>
 
-          <article class="skill-card reveal">
+          <article class="skill-card reveal" data-tilt-3d>
             <div class="skill-icon-row">
               <span class="skill-icon-box" aria-hidden="true">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
@@ -669,16 +687,20 @@
     <section class="section" id="portfolio" aria-labelledby="portfolio-heading">
       <div class="container">
         <div class="section-header">
-          <div>
+          <div class="section-header-main">
             <div class="section-kicker">
               <span class="mono-id">SEC-04</span>
               <span>Selected deliverables</span>
             </div>
             <h2 class="section-title" id="portfolio-heading">My portfolio</h2>
+            <p class="section-lead">
+              Production retail web apps for Shinemart alongside enterprise UI/UX and .NET modules from Telkom Indonesia and Xsis Academy
+            </p>
           </div>
-          <p class="section-lead">
-            Production retail web apps for Shinemart alongside enterprise UI/UX and .NET modules from Telkom Indonesia and Xsis Academy
-          </p>
+          <div class="section-3d-badge">
+            <canvas class="section-3d-canvas" data-scene="portfolio" aria-label="Interactive 3D layered UI deck"></canvas>
+            <span class="section-3d-label">3D · Portfolio</span>
+          </div>
         </div>
 
         <div class="portfolio-toolbar">
@@ -694,6 +716,7 @@
         <div class="portfolio-featured" id="portfolio-featured">
           <article
             class="project-card project-card--featured reveal"
+            data-tilt-3d
             data-category="web"
             data-id="PRJ-01"
             data-title="Shinemart Digital Storefront"
@@ -737,6 +760,7 @@
 
           <article
             class="project-card project-card--featured reveal"
+            data-tilt-3d
             data-category="web"
             data-id="PRJ-02"
             data-title="POS Shinemart"
@@ -983,16 +1007,20 @@
     <section class="section" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <div class="section-header">
-          <div>
+          <div class="section-header-main">
             <div class="section-kicker">
               <span class="mono-id">SEC-05</span>
               <span>Reach out</span>
             </div>
             <h2 class="section-title" id="contact-heading">Contact me</h2>
+            <p class="section-lead">
+              Log an inquiry ticket below or contact me directly for IT Helpdesk, UI/UX design, or web development opportunities
+            </p>
           </div>
-          <p class="section-lead">
-            Log an inquiry ticket below or contact me directly for IT Helpdesk, UI/UX design, or web development opportunities
-          </p>
+          <div class="section-3d-badge">
+            <canvas class="section-3d-canvas" data-scene="contact" aria-label="Interactive 3D dispatch paper plane and signal arcs"></canvas>
+            <span class="section-3d-label">3D · Contact</span>
+          </div>
         </div>
 
         <div class="contact-grid">
@@ -1082,7 +1110,7 @@
             </div>
           </div>
 
-          <div class="ticket-form-card reveal">
+          <div class="ticket-form-card reveal" data-tilt-3d>
             <div class="ticket-form-head">
               <h3 class="ticket-form-title">New inquiry ticket</h3>
               <span class="mono-id">Queue · Direct</span>
@@ -1228,6 +1256,7 @@
     </div>
   </div>
 
+  <script type="module" src="js/section-3d.js"></script>
   <script defer src="js/portfolio.js"></script>
 </body>
 
