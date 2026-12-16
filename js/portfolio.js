@@ -2,7 +2,6 @@
   'use strict';
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const finePointer = window.matchMedia('(pointer: fine)').matches;
 
   /* ------------------------------------------------------------------------
      1. Mobile Navigation Drawer
@@ -64,37 +63,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Interactive 3D-Tilt Cards (#about + [data-tilt-3d])
-     ------------------------------------------------------------------------ */
-  function attachTilt3D(el, maxTilt) {
-    if (!el) return;
-    el.addEventListener('pointermove', (e) => {
-      const rect = el.getBoundingClientRect();
-      if (!rect.width || !rect.height) return;
-      const nx = (e.clientX - rect.left) / rect.width;
-      const ny = (e.clientY - rect.top) / rect.height;
-      const rotateY = (nx - 0.5) * (maxTilt * 2);
-      const rotateX = (0.5 - ny) * (maxTilt * 2);
-
-      el.style.transform = `perspective(960px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
-      el.style.setProperty('--sheen-x', `${(nx * 100).toFixed(1)}%`);
-      el.style.setProperty('--sheen-y', `${(ny * 100).toFixed(1)}%`);
-    });
-
-    el.addEventListener('pointerleave', () => {
-      el.style.transform = 'perspective(960px) rotateX(0deg) rotateY(0deg)';
-    });
-  }
-
-  if (finePointer && !reducedMotion) {
-    attachTilt3D(document.getElementById('staff-card'), 5);
-    document.querySelectorAll('[data-tilt-3d]').forEach((card) => {
-      attachTilt3D(card, 3.5);
-    });
-  }
-
-  /* ------------------------------------------------------------------------
-     4. Helpdesk Triage Runbook Switcher (#qualification)
+     3. Helpdesk Triage Runbook Switcher (#qualification)
      ------------------------------------------------------------------------ */
   const runbookTabs = Array.from(document.querySelectorAll('.runbook-tab'));
   const runbookPanels = Array.from(document.querySelectorAll('.runbook-panel'));
